@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">云朵宠物洗护门店位置地图</title>
+  <desc id="desc">以上海市宜川路街道陕西北路1620号为中心的清爽宠物店风格插画地图。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset=".52" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#eaf6f1"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff9b7f"/>
+      <stop offset="1" stop-color="#f46d58"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#26302e" flood-opacity=".16"/>
+    </filter>
+    <pattern id="tinyPaws" width="116" height="116" patternUnits="userSpaceOnUse">
+      <circle cx="26" cy="28" r="5" fill="#8ed1bc" opacity=".24"/>
+      <circle cx="43" cy="25" r="5" fill="#8ed1bc" opacity=".24"/>
+      <circle cx="35" cy="42" r="8" fill="#8ed1bc" opacity=".24"/>
+      <circle cx="92" cy="84" r="4" fill="#ff8c70" opacity=".18"/>
+      <circle cx="105" cy="82" r="4" fill="#ff8c70" opacity=".18"/>
+      <circle cx="99" cy="96" r="7" fill="#ff8c70" opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <rect width="1440" height="900" fill="url(#tinyPaws)"/>
+
+  <path d="M0 702c188-56 285-34 421-18 202 23 342-42 492-52 200-14 349 54 527 16v252H0z" fill="#dff2e9"/>
+  <path d="M792 0 612 272 520 440 398 612 312 900" fill="none" stroke="#ffffff" stroke-width="94" stroke-linecap="round"/>
+  <path d="M792 0 612 272 520 440 398 612 312 900" fill="none" stroke="#d6e0dc" stroke-width="100" stroke-linecap="round" opacity=".8"/>
+  <path d="M792 0 612 272 520 440 398 612 312 900" fill="none" stroke="#ffffff" stroke-width="76" stroke-linecap="round"/>
+
+  <path d="M66 548 330 478 558 430 804 366 1100 288 1408 204" fill="none" stroke="#d6e0dc" stroke-width="96" stroke-linecap="round"/>
+  <path d="M66 548 330 478 558 430 804 366 1100 288 1408 204" fill="none" stroke="#ffffff" stroke-width="74" stroke-linecap="round"/>
+  <path d="M86 214 276 282 468 346 698 418 952 504 1216 592 1440 666" fill="none" stroke="#d6e0dc" stroke-width="78" stroke-linecap="round"/>
+  <path d="M86 214 276 282 468 346 698 418 952 504 1216 592 1440 666" fill="none" stroke="#fffdfa" stroke-width="58" stroke-linecap="round"/>
+  <path d="M1148 0 1076 170 1038 346 968 520 884 728 828 900" fill="none" stroke="#f3d992" stroke-width="82" stroke-linecap="round"/>
+  <path d="M1148 0 1076 170 1038 346 968 520 884 728 828 900" fill="none" stroke="#fff1bd" stroke-width="54" stroke-linecap="round"/>
+
+  <g fill="#eef3f0" stroke="#dbe4df" stroke-width="4">
+    <rect x="112" y="88" width="188" height="106" rx="18"/>
+    <rect x="338" y="80" width="214" height="128" rx="18"/>
+    <rect x="888" y="86" width="180" height="130" rx="18"/>
+    <rect x="1160" y="276" width="176" height="116" rx="18"/>
+    <rect x="132" y="634" width="220" height="122" rx="18"/>
+    <rect x="1004" y="654" width="244" height="126" rx="18"/>
+    <rect x="616" y="676" width="154" height="110" rx="18"/>
+  </g>
+
+  <g fill="#caeadc">
+    <path d="M476 632c82-66 216-88 318-50 72 26 126 91 132 164H420c4-45 20-82 56-114z"/>
+    <circle cx="532" cy="718" r="38" fill="#eff9f4"/>
+    <path d="M666 642c60 12 108 46 130 92" fill="none" stroke="#eff9f4" stroke-width="24" stroke-linecap="round"/>
+  </g>
+
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#66706d" font-weight="700">
+    <text x="340" y="386" font-size="28" transform="rotate(16 340 386)">陕西北路</text>
+    <text x="750" y="340" font-size="28" transform="rotate(-15 750 340)">宜川路街道</text>
+    <text x="1048" y="230" font-size="28" transform="rotate(-76 1048 230)">中山北路</text>
+    <text x="180" y="178" font-size="22">社区花园</text>
+    <text x="388" y="160" font-size="22">华生大厦</text>
+    <text x="1022" y="732" font-size="22">光明城市</text>
+    <text x="158" y="724" font-size="22">澳门路</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M708 220c-88 0-160 70-160 157 0 118 160 257 160 257s160-139 160-257c0-87-72-157-160-157z" fill="url(#pin)"/>
+    <circle cx="708" cy="373" r="86" fill="#fffdf8"/>
+    <path d="M670 374c13-45 63-45 76 0 17 58-93 58-76 0z" fill="#257c68"/>
+    <circle cx="667" cy="333" r="22" fill="#257c68"/>
+    <circle cx="748" cy="333" r="22" fill="#257c68"/>
+    <circle cx="680" cy="421" r="14" fill="#257c68"/>
+    <circle cx="734" cy="421" r="14" fill="#257c68"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="790" y="428" width="424" height="154" rx="28" fill="#fffdf8"/>
+    <path d="M834 494c10-34 50-34 60 0 12 42-72 42-60 0z" fill="#ff8c70"/>
+    <circle cx="832" cy="464" r="15" fill="#ff8c70"/>
+    <circle cx="894" cy="464" r="15" fill="#ff8c70"/>
+    <text x="930" y="480" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="34" fill="#26302e" font-weight="900">云朵宠物洗护</text>
+    <text x="930" y="528" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" fill="#66706d" font-weight="700">上海市宜川路街道陕西北路 1620 号</text>
+  </g>
+
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="800">
+    <rect x="92" y="72" width="274" height="56" rx="28" fill="#ffffff" opacity=".92"/>
+    <text x="126" y="109" font-size="24" fill="#257c68">清爽宠物友好路线图</text>
+  </g>
+</svg>
