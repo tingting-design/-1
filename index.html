@@ -260,6 +260,51 @@
       line-height: 1.25;
     }
 
+    .arrival-picker {
+      margin-top: 12px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .arrival-picker span {
+      color: rgba(255, 255, 255, .82);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .arrival-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .arrival-time {
+      min-height: 34px;
+      padding: 0 12px;
+      border: 1px solid rgba(255, 255, 255, .34);
+      border-radius: var(--radius);
+      color: #fff;
+      background: rgba(255, 255, 255, .14);
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .arrival-time:hover,
+    .arrival-time.is-selected {
+      border-color: rgba(255, 255, 255, .72);
+      background: rgba(255, 255, 255, .24);
+      transform: translateY(-1px);
+    }
+
+    .arrival-note {
+      min-height: 19px;
+      margin: 0;
+      color: rgba(255, 255, 255, .78);
+      font-size: 13px;
+    }
+
     .section {
       padding: 82px 0;
     }
@@ -830,7 +875,19 @@
           <div class="status-list">
             <div class="status-item">
               <i data-lucide="timer" aria-hidden="true"></i>
-              <div><strong>今日可约</strong>10:30、14:00、16:30 仍有空位</div>
+              <div>
+                <strong>今日可约</strong>
+                <span>10:30、14:00、16:30 仍有空位</span>
+                <div class="arrival-picker" aria-label="选择期望到店时间">
+                  <span>期望到店时间</span>
+                  <div class="arrival-options">
+                    <button class="arrival-time" type="button" data-arrival-time="10:30">10:30</button>
+                    <button class="arrival-time" type="button" data-arrival-time="14:00">14:00</button>
+                    <button class="arrival-time" type="button" data-arrival-time="16:30">16:30</button>
+                  </div>
+                  <p class="arrival-note" aria-live="polite"></p>
+                </div>
+              </div>
             </div>
             <div class="status-item">
               <i data-lucide="shield-check" aria-hidden="true"></i>
@@ -1105,6 +1162,47 @@
         links.style.border = isOpen ? "" : "1px solid var(--line)";
         links.style.borderRadius = isOpen ? "" : "var(--radius)";
         links.style.boxShadow = isOpen ? "" : "var(--shadow)";
+      });
+
+      const arrivalButtons = Array.from(document.querySelectorAll(".arrival-time"));
+      const arrivalNote = document.querySelector(".arrival-note");
+      const bookingTime = document.querySelector('select[name="time"]');
+      const bookingDate = document.querySelector('input[name="date"]');
+      const formatLocalDate = (date) => {
+        const year = date.getFullYear();
+        const month = String(date.getMonth() + 1).padStart(2, "0");
+        const day = String(date.getDate()).padStart(2, "0");
+        return `${year}-${month}-${day}`;
+      };
+
+      const setArrivalTime = (time) => {
+        if (bookingTime) {
+          bookingTime.value = time;
+        }
+
+        if (bookingDate && !bookingDate.value) {
+          bookingDate.value = formatLocalDate(new Date());
+        }
+
+        arrivalButtons.forEach((button) => {
+          button.classList.toggle("is-selected", button.dataset.arrivalTime === time);
+        });
+
+        if (arrivalNote) {
+          arrivalNote.textContent = `已选择 ${time} 到店`;
+        }
+      };
+
+      arrivalButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          setArrivalTime(button.dataset.arrivalTime);
+        });
+      });
+
+      bookingTime?.addEventListener("change", () => {
+        arrivalButtons.forEach((button) => {
+          button.classList.toggle("is-selected", button.dataset.arrivalTime === bookingTime.value);
+        });
       });
 
       const carousel = document.querySelector(".gallery-carousel");
